@@ -1,0 +1,9 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+/build/
+**/doc/api/
+/ios/Flutter/.last_build_id
